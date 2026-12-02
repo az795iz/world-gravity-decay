@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "worldgravdecay",
+  "version": "${version}",
+  "name": "World Gravity Decay",
+  "description": "Starts with normal gravity and automatically decreases it over time.",
+  "authors": ["az795iz"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.worldgravdecay.WorldGravDecayMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.3",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
